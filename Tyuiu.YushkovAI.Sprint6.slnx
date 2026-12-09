@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task0.V30.Lib/Tyuiu.YushkovAI.Sprint6.Task0.V30.Lib.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task0.V30.Test/Tyuiu.YushkovAI.Sprint6.Task0.V30.Test.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task0.V30/Tyuiu.YushkovAI.Sprint6.Task0.V30.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task1.V28.Lib/Tyuiu.YushkovAI.Sprint6.Task1.V28.Lib.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task1.V28.Test/Tyuiu.YushkovAI.Sprint6.Task1.V28.Test.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task1.V28/Tyuiu.YushkovAI.Sprint6.Task1.V28.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task2.V14.Lib/Tyuiu.YushkovAI.Sprint6.Task2.V14.Lib.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task2.V14.Test/Tyuiu.YushkovAI.Sprint6.Task2.V14.Test.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task2.V14/Tyuiu.YushkovAI.Sprint6.Task2.V14.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task3.V26.Lib/Tyuiu.YushkovAI.Sprint6.Task3.V26.Lib.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task3.V26.Test/Tyuiu.YushkovAI.Sprint6.Task3.V26.Test.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task3.V26/Tyuiu.YushkovAI.Sprint6.Task3.V26.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task4.V22.Lib/Tyuiu.YushkovAI.Sprint6.Task4.V22.Lib.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task4.V22.Test/Tyuiu.YushkovAI.Sprint6.Task4.V22.Test.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task4.V22/Tyuiu.YushkovAI.Sprint6.Task4.V22.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task5.V14.Lib/Tyuiu.YushkovAI.Sprint6.Task5.V14.Lib.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task5.V14.Test/Tyuiu.YushkovAI.Sprint6.Task5.V14.Test.csproj" />
+    <Project Path="Tyuiu.YushkovAI.Sprint6.Task5.V14/Tyuiu.YushkovAI.Sprint6.Task5.V14.csproj" />
+  </Folder>
+</Solution>
