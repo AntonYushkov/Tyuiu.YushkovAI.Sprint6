@@ -40,7 +40,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task5.V14
             string path = textBoxPath.Text.Trim();
             if (!File.Exists(path))
             {
-                ShowFileError("Выберите существующий файл с помощью кнопки «Открыть».");
+                ShowFileError("Выберите существующий файл с помощью кнопки «Выбрать файл».");
                 return;
             }
 

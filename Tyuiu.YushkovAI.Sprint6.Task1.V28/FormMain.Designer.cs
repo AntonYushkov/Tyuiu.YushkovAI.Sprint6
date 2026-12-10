@@ -103,7 +103,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task1.V28
             groupBoxOutput.Size = new Size(308, 312);
             groupBoxOutput.TabIndex = 4;
             groupBoxOutput.TabStop = false;
-            groupBoxOutput.Text = "Результат";
+            groupBoxOutput.Text = "Вывод данных";
 
             textBoxResult.AccessibleName = "Таблица значений функции";
             textBoxResult.BackColor = SystemColors.Window;

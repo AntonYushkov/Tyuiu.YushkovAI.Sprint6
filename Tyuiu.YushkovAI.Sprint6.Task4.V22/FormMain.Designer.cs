@@ -120,7 +120,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             groupBoxOutput.Size = new Size(312, 438);
             groupBoxOutput.TabIndex = 3;
             groupBoxOutput.TabStop = false;
-            groupBoxOutput.Text = "Результат";
+            groupBoxOutput.Text = "Вывод данных";
 
             textBoxResult.Name = "textBoxResult";
             textBoxResult.AccessibleName = "Таблица значений функции";

@@ -41,7 +41,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task5.V14
             textBoxPath.Size = new Size(658, 23);
             buttonOpen.Location = new Point(683, 21);
             buttonOpen.Size = new Size(129, 29);
-            buttonOpen.Text = "Открыть…";
+            buttonOpen.Text = "Выбрать файл…";
             buttonOpen.Click += buttonOpen_Click;
 
             groupBoxOutput.Location = new Point(12, 168);

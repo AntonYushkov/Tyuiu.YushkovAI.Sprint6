@@ -62,7 +62,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task2.V14
             labelFormula.Font = new Font("Cambria", 15F);
             labelFormula.Location = new Point(12, 58);
             labelFormula.Name = "labelFormula";
-            labelFormula.Text = "F(x) = 5 − 3x + (1 + sin(x)) / (2x − 0.5)";
+            labelFormula.Text = "F(x) = 5 − 3x + (1 + sin(x)) / (2x − 0,5)";
 
             labelPrecision.AutoSize = true;
             labelPrecision.Location = new Point(12, 110);
