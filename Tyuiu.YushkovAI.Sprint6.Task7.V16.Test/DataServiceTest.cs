@@ -12,7 +12,16 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16.Test
             string path = Path.GetTempFileName();
             try
             {
-                File.WriteAllLines(path, new[] { "1;2;3;4", "4;6;8;10", "-5;0;2;9", "2;-3;4;6", "5;-7;0;-8", "7;8;9;10" });
+                File.WriteAllLines(path, new[]
+                {
+                    "1;2;3;4",
+                    "4;6;8;10",
+                    "-5;0;2;9",
+                    "2;-3;4;6",
+                    "5;-7;0;-8",
+                    "7;8;9;10"
+                });
+                DataService dataService = new DataService();
                 int[,] expected =
                 {
                     { 1, 2, 3, 4 },
@@ -23,7 +32,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16.Test
                     { 7, 8, 9, 10 }
                 };
 
-                CollectionAssert.AreEqual(expected, new DataService().GetMatrix(path));
+                int[,] result = dataService.GetMatrix(path);
+                CollectionAssert.AreEqual(expected, result);
             }
             finally
             {

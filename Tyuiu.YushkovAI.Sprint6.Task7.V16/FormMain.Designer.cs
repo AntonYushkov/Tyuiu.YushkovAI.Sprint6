@@ -2,18 +2,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
 {
     partial class FormMain
     {
-        private GroupBox groupBoxTask;
-        private Label labelCondition;
-        private GroupBox groupBoxInput;
-        private GroupBox groupBoxOutput;
-        private DataGridView dataGridViewIn;
-        private DataGridView dataGridViewOut;
-        private Label labelStatus;
-        private Button buttonOpen;
-        private Button buttonHelp;
-        private Button buttonSave;
-        private Button buttonCalculate;
-
         private void InitializeComponent()
         {
             groupBoxTask = new GroupBox();
@@ -29,6 +17,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             buttonCalculate = new Button();
             SuspendLayout();
 
+            // Условие
             groupBoxTask.Location = new Point(12, 60);
             groupBoxTask.Size = new Size(948, 79);
             groupBoxTask.Text = "Условие";
@@ -37,6 +26,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             labelCondition.Location = new Point(12, 25);
             labelCondition.Text = "Открыть InPutFileTask7V16.csv и показать исходную матрицу.\r\nВ пятой строке заменить нечётные числа на −1. Сохранить результат в OutPutFileTask7.csv.";
 
+            // Исходная матрица
             groupBoxInput.Location = new Point(12, 145);
             groupBoxInput.Size = new Size(468, 278);
             groupBoxInput.Text = "Ввод данных";
@@ -54,6 +44,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             dataGridViewIn.RowHeadersWidth = 45;
             dataGridViewIn.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
 
+            // Результат
             groupBoxOutput.Location = new Point(492, 145);
             groupBoxOutput.Size = new Size(468, 278);
             groupBoxOutput.Text = "Вывод данных";
@@ -71,6 +62,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             dataGridViewOut.RowHeadersWidth = 45;
             dataGridViewOut.DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
 
+            // Выбрать файл
             buttonOpen.Name = "buttonOpen";
             buttonOpen.Location = new Point(12, 12);
             buttonOpen.Size = new Size(126, 38);
@@ -79,6 +71,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             buttonOpen.UseVisualStyleBackColor = true;
             buttonOpen.Click += buttonOpen_Click;
 
+            // Справка
             buttonHelp.Name = "buttonHelp";
             buttonHelp.Location = new Point(832, 12);
             buttonHelp.Size = new Size(128, 38);
@@ -87,6 +80,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             buttonHelp.UseVisualStyleBackColor = true;
             buttonHelp.Click += buttonHelp_Click;
 
+            // Сохранить результат
             buttonSave.Name = "buttonSave";
             buttonSave.Location = new Point(294, 12);
             buttonSave.Size = new Size(128, 38);
@@ -96,6 +90,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             buttonSave.UseVisualStyleBackColor = true;
             buttonSave.Click += buttonSave_Click;
 
+            // Выполнить расчёт
             buttonCalculate.Name = "buttonCalculate";
             buttonCalculate.Location = new Point(144, 12);
             buttonCalculate.Size = new Size(144, 38);
@@ -105,11 +100,13 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             buttonCalculate.UseVisualStyleBackColor = true;
             buttonCalculate.Click += buttonCalculate_Click;
 
+            // Строка состояния
             labelStatus.Location = new Point(12, 427);
             labelStatus.Size = new Size(948, 26);
             labelStatus.Text = "Выберите исходный файл.";
             labelStatus.TextAlign = ContentAlignment.MiddleLeft;
 
+            // Главное окно
             AcceptButton = buttonCalculate;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -126,5 +123,17 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             Text = "Спринт 6 | Задание 7 | Вариант 16 | Юшков А. И.";
             ResumeLayout(false);
         }
+
+        private GroupBox groupBoxTask;
+        private Label labelCondition;
+        private GroupBox groupBoxInput;
+        private DataGridView dataGridViewIn;
+        private GroupBox groupBoxOutput;
+        private DataGridView dataGridViewOut;
+        private Button buttonOpen;
+        private Button buttonHelp;
+        private Button buttonSave;
+        private Button buttonCalculate;
+        private Label labelStatus;
     }
 }

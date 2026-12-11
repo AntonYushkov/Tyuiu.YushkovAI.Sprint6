@@ -18,7 +18,12 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16.Lib
                 throw new FormatException("В CSV-файле нет строк.");
             }
 
-            char separator = lines[0].Contains(';') ? ';' : ',';
+            char separator = ',';
+            if (lines[0].Contains(';'))
+            {
+                separator = ';';
+            }
+
             int columns = lines[0].Split(separator).Length;
             int[,] matrix = new int[lines.Length, columns];
 
@@ -32,10 +37,17 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16.Lib
 
                 for (int column = 0; column < columns; column++)
                 {
-                    if (!int.TryParse(cells[column], NumberStyles.Integer, CultureInfo.InvariantCulture,
-                        out matrix[row, column]))
+                    try
                     {
-                        throw new FormatException($"В строке {row + 1}, столбце {column + 1} ожидается целое число.");
+                        matrix[row, column] = Convert.ToInt32(cells[column], CultureInfo.InvariantCulture);
+                    }
+                    catch (FormatException exception)
+                    {
+                        throw new FormatException($"В строке {row + 1}, столбце {column + 1} ожидается целое число.", exception);
+                    }
+                    catch (OverflowException exception)
+                    {
+                        throw new FormatException($"Число в строке {row + 1}, столбце {column + 1} выходит за пределы int.", exception);
                     }
                 }
             }
@@ -45,12 +57,22 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16.Lib
 
         public int[,] Calculate(int[,] matrix)
         {
-            int[,] result = (int[,])matrix.Clone();
+            int rows = matrix.GetLength(0);
+            int columns = matrix.GetLength(1);
+            int[,] result = new int[rows, columns];
+            for (int row = 0; row < rows; row++)
+            {
+                for (int column = 0; column < columns; column++)
+                {
+                    result[row, column] = matrix[row, column];
+                }
+            }
+
             const int fifthRow = 4;
 
-            if (result.GetLength(0) > fifthRow)
+            if (rows > fifthRow)
             {
-                for (int column = 0; column < result.GetLength(1); column++)
+                for (int column = 0; column < columns; column++)
                 {
                     if (result[fifthRow, column] % 2 != 0)
                     {
@@ -64,17 +86,22 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16.Lib
 
         public void SaveMatrix(string path, int[,] matrix)
         {
-            using StreamWriter writer = new StreamWriter(path);
-            string[] cells = new string[matrix.GetLength(1)];
-
-            for (int row = 0; row < matrix.GetLength(0); row++)
+            using (StreamWriter writer = new StreamWriter(path))
             {
-                for (int column = 0; column < cells.Length; column++)
+                for (int row = 0; row < matrix.GetLength(0); row++)
                 {
-                    cells[column] = matrix[row, column].ToString(CultureInfo.InvariantCulture);
-                }
+                    for (int column = 0; column < matrix.GetLength(1); column++)
+                    {
+                        if (column > 0)
+                        {
+                            writer.Write(';');
+                        }
 
-                writer.WriteLine(string.Join(";", cells));
+                        writer.Write(matrix[row, column].ToString(CultureInfo.InvariantCulture));
+                    }
+
+                    writer.WriteLine();
+                }
             }
         }
     }

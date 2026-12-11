@@ -4,14 +4,14 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
 {
     public partial class FormMain : Form
     {
-        private readonly DataService dataService = new DataService();
-        private int[,]? inputMatrix;
-        private int[,]? resultMatrix;
-
         public FormMain()
         {
             InitializeComponent();
         }
+
+        private readonly DataService dataService = new DataService();
+        private int[,]? inputMatrix;
+        private int[,]? resultMatrix;
 
         private void buttonOpen_Click(object? sender, EventArgs e)
         {
@@ -39,7 +39,17 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
                 buttonSave.Enabled = false;
                 labelStatus.Text = $"Загружен файл {Path.GetFileName(dialog.FileName)}";
             }
-            catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or FormatException)
+            catch (IOException exception)
+            {
+                MessageBox.Show(this, exception.Message, "Ошибка чтения CSV",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            catch (UnauthorizedAccessException exception)
+            {
+                MessageBox.Show(this, exception.Message, "Ошибка чтения CSV",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            catch (FormatException exception)
             {
                 MessageBox.Show(this, exception.Message, "Ошибка чтения CSV",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -85,7 +95,12 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
                 dataService.SaveMatrix(dialog.FileName, resultMatrix);
                 labelStatus.Text = $"Сохранён файл {Path.GetFileName(dialog.FileName)}";
             }
-            catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
+            catch (IOException exception)
+            {
+                MessageBox.Show(this, exception.Message, "Ошибка записи CSV",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+            catch (UnauthorizedAccessException exception)
             {
                 MessageBox.Show(this, exception.Message, "Ошибка записи CSV",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
