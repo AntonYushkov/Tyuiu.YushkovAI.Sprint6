@@ -131,8 +131,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
 
         private void buttonHelp_Click(object? sender, EventArgs e)
         {
-            MessageBox.Show(this, "Задание выполнил Юшков Антон Ильич, группа ПКТб-26-1.",
-                "Справка", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            using FormHelp help = new FormHelp();
+            help.ShowDialog(this);
         }
     }
 }

@@ -13,6 +13,7 @@
     <Compile Update="FormMain.Designer.cs">
       <DependentUpon>FormMain.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Frieren.png" />
     <ProjectReference Include="..\Tyuiu.YushkovAI.Sprint6.Task7.V16.Lib\Tyuiu.YushkovAI.Sprint6.Task7.V16.Lib.csproj" />
   </ItemGroup>
 </Project>
