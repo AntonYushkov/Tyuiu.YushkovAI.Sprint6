@@ -11,7 +11,9 @@ namespace Tyuiu.YushkovAI.Sprint6.Task5.V14
         public FormMain()
         {
             InitializeComponent();
+            MinimumSize = Size;
             textBoxPath.Text = Path.Combine(@"C:\DataSprint6", InputFileName);
+            panelChart.Resize += (_, _) => panelChart.Invalidate();
         }
 
         private void buttonOpen_Click(object? sender, EventArgs e)

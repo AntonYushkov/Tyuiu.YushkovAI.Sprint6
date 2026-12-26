@@ -108,6 +108,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task2.V14
             groupBoxOutput.Location = new Point(554, 12);
             groupBoxOutput.Name = "groupBoxOutput";
             groupBoxOutput.Size = new Size(180, 356);
+            groupBoxOutput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxOutput.TabIndex = 4;
             groupBoxOutput.TabStop = false;
             groupBoxOutput.Text = "Вывод данных";
@@ -124,6 +125,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task2.V14
             dataGridViewFunction.ReadOnly = true;
             dataGridViewFunction.RowHeadersVisible = false;
             dataGridViewFunction.Size = new Size(164, 322);
+            dataGridViewFunction.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridViewFunction.TabIndex = 0;
 
             styleX.Alignment = DataGridViewContentAlignment.MiddleRight;
@@ -147,6 +149,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task2.V14
             buttonGetHelp.Location = new Point(259, 316);
             buttonGetHelp.Name = "buttonGetHelp";
             buttonGetHelp.Size = new Size(129, 52);
+            buttonGetHelp.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             buttonGetHelp.TabIndex = 2;
             buttonGetHelp.Text = "Справка";
             buttonGetHelp.UseVisualStyleBackColor = false;
@@ -156,6 +159,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task2.V14
             buttonCalculate.Location = new Point(394, 316);
             buttonCalculate.Name = "buttonCalculate";
             buttonCalculate.Size = new Size(154, 52);
+            buttonCalculate.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             buttonCalculate.TabIndex = 3;
             buttonCalculate.Text = "Выполнить";
             buttonCalculate.UseVisualStyleBackColor = false;
@@ -170,8 +174,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task2.V14
             Controls.Add(buttonGetHelp);
             Controls.Add(buttonCalculate);
             Controls.Add(groupBoxOutput);
-            FormBorderStyle = FormBorderStyle.FixedSingle;
-            MaximizeBox = false;
+            FormBorderStyle = FormBorderStyle.Sizable;
+            MaximizeBox = true;
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Задание 2 | Вариант 14 | Юшков А. И.";

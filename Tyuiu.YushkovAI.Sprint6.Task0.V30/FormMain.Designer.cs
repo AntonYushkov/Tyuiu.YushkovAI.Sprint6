@@ -37,6 +37,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task0.V30
             groupBoxTask.Location = new Point(12, 12);
             groupBoxTask.Name = "groupBoxTask";
             groupBoxTask.Size = new Size(596, 114);
+            groupBoxTask.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxTask.TabIndex = 0;
             groupBoxTask.TabStop = false;
             groupBoxTask.Text = "Условие";
@@ -70,6 +71,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task0.V30
             textBoxX.Location = new Point(12, 46);
             textBoxX.Name = "textBoxX";
             textBoxX.Size = new Size(268, 23);
+            textBoxX.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             textBoxX.TabIndex = 1;
             textBoxX.Text = "3";
 
@@ -78,6 +80,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task0.V30
             groupBoxOutput.Location = new Point(316, 138);
             groupBoxOutput.Name = "groupBoxOutput";
             groupBoxOutput.Size = new Size(292, 92);
+            groupBoxOutput.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxOutput.TabIndex = 2;
             groupBoxOutput.TabStop = false;
             groupBoxOutput.Text = "Вывод данных";
@@ -94,11 +97,13 @@ namespace Tyuiu.YushkovAI.Sprint6.Task0.V30
             textBoxResult.Name = "textBoxResult";
             textBoxResult.ReadOnly = true;
             textBoxResult.Size = new Size(268, 23);
+            textBoxResult.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             textBoxResult.TabIndex = 1;
 
             buttonGetHelp.Location = new Point(384, 244);
             buttonGetHelp.Name = "buttonGetHelp";
             buttonGetHelp.Size = new Size(104, 32);
+            buttonGetHelp.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonGetHelp.TabIndex = 3;
             buttonGetHelp.Text = "Справка";
             buttonGetHelp.UseVisualStyleBackColor = true;
@@ -107,6 +112,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task0.V30
             buttonCalculate.Location = new Point(496, 244);
             buttonCalculate.Name = "buttonCalculate";
             buttonCalculate.Size = new Size(112, 32);
+            buttonCalculate.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonCalculate.TabIndex = 4;
             buttonCalculate.Text = "Выполнить";
             buttonCalculate.UseVisualStyleBackColor = true;
@@ -121,8 +127,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task0.V30
             Controls.Add(groupBoxOutput);
             Controls.Add(buttonGetHelp);
             Controls.Add(buttonCalculate);
-            FormBorderStyle = FormBorderStyle.FixedSingle;
-            MaximizeBox = false;
+            FormBorderStyle = FormBorderStyle.Sizable;
+            MaximizeBox = true;
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Задание 0 | Вариант 30 | Юшков А. И.";

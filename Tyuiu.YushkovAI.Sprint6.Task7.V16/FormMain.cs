@@ -7,6 +7,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
         public FormMain()
         {
             InitializeComponent();
+            MinimumSize = Size;
         }
 
         private readonly DataService dataService = new DataService();

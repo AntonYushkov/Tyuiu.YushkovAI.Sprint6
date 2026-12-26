@@ -20,6 +20,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             // Условие
             groupBoxTask.Location = new Point(12, 60);
             groupBoxTask.Size = new Size(948, 79);
+            groupBoxTask.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxTask.Text = "Условие";
             groupBoxTask.Controls.Add(labelCondition);
             labelCondition.AutoSize = true;
@@ -29,12 +30,14 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             // Исходная матрица
             groupBoxInput.Location = new Point(12, 145);
             groupBoxInput.Size = new Size(468, 278);
+            groupBoxInput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             groupBoxInput.Text = "Ввод данных";
             groupBoxInput.Controls.Add(dataGridViewIn);
             dataGridViewIn.Name = "dataGridViewIn";
             dataGridViewIn.AccessibleName = "Исходная матрица";
             dataGridViewIn.Location = new Point(12, 24);
             dataGridViewIn.Size = new Size(444, 242);
+            dataGridViewIn.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridViewIn.TabIndex = 0;
             dataGridViewIn.ReadOnly = true;
             dataGridViewIn.AllowUserToAddRows = false;
@@ -47,12 +50,14 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             // Результат
             groupBoxOutput.Location = new Point(492, 145);
             groupBoxOutput.Size = new Size(468, 278);
+            groupBoxOutput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxOutput.Text = "Вывод данных";
             groupBoxOutput.Controls.Add(dataGridViewOut);
             dataGridViewOut.Name = "dataGridViewOut";
             dataGridViewOut.AccessibleName = "Матрица после обработки";
             dataGridViewOut.Location = new Point(12, 24);
             dataGridViewOut.Size = new Size(444, 242);
+            dataGridViewOut.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             dataGridViewOut.TabIndex = 0;
             dataGridViewOut.ReadOnly = true;
             dataGridViewOut.AllowUserToAddRows = false;
@@ -75,6 +80,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             buttonHelp.Name = "buttonHelp";
             buttonHelp.Location = new Point(832, 12);
             buttonHelp.Size = new Size(128, 38);
+            buttonHelp.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             buttonHelp.TabIndex = 3;
             buttonHelp.Text = "Справка";
             buttonHelp.UseVisualStyleBackColor = true;
@@ -103,6 +109,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             // Строка состояния
             labelStatus.Location = new Point(12, 427);
             labelStatus.Size = new Size(948, 26);
+            labelStatus.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             labelStatus.Text = "Выберите исходный файл.";
             labelStatus.TextAlign = ContentAlignment.MiddleLeft;
 
@@ -116,8 +123,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
                 groupBoxTask, groupBoxInput, groupBoxOutput, labelStatus,
                 buttonOpen, buttonHelp, buttonSave, buttonCalculate
             });
-            FormBorderStyle = FormBorderStyle.FixedSingle;
-            MaximizeBox = false;
+            FormBorderStyle = FormBorderStyle.Sizable;
+            MaximizeBox = true;
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Задание 7 | Вариант 16 | Юшков А. И.";

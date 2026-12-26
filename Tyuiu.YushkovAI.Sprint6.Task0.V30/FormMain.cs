@@ -9,6 +9,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task0.V30
         public FormMain()
         {
             InitializeComponent();
+            MinimumSize = Size;
         }
 
         private void buttonCalculate_Click(object? sender, EventArgs e)

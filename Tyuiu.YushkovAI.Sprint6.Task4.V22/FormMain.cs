@@ -13,6 +13,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
         public FormMain()
         {
             InitializeComponent();
+            MinimumSize = Size;
+            panelChart.Resize += (_, _) => panelChart.Invalidate();
         }
 
         private void buttonCalculate_Click(object? sender, EventArgs e)

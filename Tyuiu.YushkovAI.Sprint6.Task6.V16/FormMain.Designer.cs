@@ -29,6 +29,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task6.V16
 
             groupBoxTask.Location = new Point(12, 60);
             groupBoxTask.Size = new Size(948, 79);
+            groupBoxTask.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxTask.Text = "Условие";
             groupBoxTask.Controls.Add(labelCondition);
             labelCondition.AutoSize = true;
@@ -37,12 +38,14 @@ namespace Tyuiu.YushkovAI.Sprint6.Task6.V16
 
             groupBoxInput.Location = new Point(12, 145);
             groupBoxInput.Size = new Size(468, 278);
+            groupBoxInput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             groupBoxInput.Text = "Ввод данных";
             groupBoxInput.Controls.Add(textBoxIn);
             textBoxIn.Name = "textBoxIn";
             textBoxIn.AccessibleName = "Исходный текст";
             textBoxIn.Location = new Point(12, 24);
             textBoxIn.Size = new Size(444, 242);
+            textBoxIn.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             textBoxIn.TabIndex = 0;
             textBoxIn.ReadOnly = true;
             textBoxIn.Multiline = true;
@@ -51,12 +54,14 @@ namespace Tyuiu.YushkovAI.Sprint6.Task6.V16
 
             groupBoxOutput.Location = new Point(492, 145);
             groupBoxOutput.Size = new Size(468, 278);
+            groupBoxOutput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxOutput.Text = "Вывод данных";
             groupBoxOutput.Controls.Add(textBoxOut);
             textBoxOut.Name = "textBoxOut";
             textBoxOut.AccessibleName = "Слова с буквой b";
             textBoxOut.Location = new Point(12, 24);
             textBoxOut.Size = new Size(444, 242);
+            textBoxOut.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             textBoxOut.TabIndex = 0;
             textBoxOut.ReadOnly = true;
             textBoxOut.Multiline = true;
@@ -74,6 +79,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task6.V16
             buttonHelp.Name = "buttonHelp";
             buttonHelp.Location = new Point(832, 12);
             buttonHelp.Size = new Size(128, 38);
+            buttonHelp.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             buttonHelp.TabIndex = 2;
             buttonHelp.Text = "Справка";
             buttonHelp.UseVisualStyleBackColor = true;
@@ -90,6 +96,7 @@ namespace Tyuiu.YushkovAI.Sprint6.Task6.V16
 
             labelStatus.Location = new Point(12, 427);
             labelStatus.Size = new Size(948, 26);
+            labelStatus.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             labelStatus.Text = "Выберите исходный файл.";
             labelStatus.TextAlign = ContentAlignment.MiddleLeft;
 
@@ -102,8 +109,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task6.V16
                 groupBoxTask, groupBoxInput, groupBoxOutput, labelStatus,
                 buttonOpen, buttonHelp, buttonCalculate
             });
-            FormBorderStyle = FormBorderStyle.FixedSingle;
-            MaximizeBox = false;
+            FormBorderStyle = FormBorderStyle.Sizable;
+            MaximizeBox = true;
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Задание 6 | Вариант 16 | Юшков А. И.";
