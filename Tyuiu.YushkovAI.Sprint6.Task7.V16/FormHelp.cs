@@ -6,8 +6,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
     {
         public FormHelp()
         {
-            Text = "Справка";
-            ClientSize = new Size(760, 470);
+            Text = "О программе";
+            ClientSize = new Size(760, 430);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
             MinimizeBox = false;
@@ -32,53 +32,47 @@ namespace Tyuiu.YushkovAI.Sprint6.Task7.V16
             Panel textPanel = new Panel
             {
                 Dock = DockStyle.Fill,
-                Padding = new Padding(24, 24, 24, 70)
+                Padding = new Padding(24, 24, 24, 60)
             };
 
-            Label title = new Label
+            Font font = new Font("Segoe UI", 11F);
+            int y = 28;
+            void AddLine(string text)
             {
-                Dock = DockStyle.Top,
-                AutoSize = false,
-                Height = 40,
-                Font = new Font("Segoe UI", 16F, FontStyle.Bold),
-                Text = "Спринт 6 | Таск 7 | Вариант 16"
-            };
+                Label label = new Label
+                {
+                    AutoSize = true,
+                    Font = font,
+                    Location = new Point(24, y),
+                    Text = text
+                };
+                textPanel.Controls.Add(label);
+                y += 34;
+            }
 
-            Label author = new Label
-            {
-                Dock = DockStyle.Top,
-                AutoSize = false,
-                Height = 36,
-                Font = new Font("Segoe UI", 11F, FontStyle.Italic),
-                Text = "Выполнил: Юшков Антон Ильич, группа ПКТб-26-1"
-            };
+            AddLine("Разработчик: Юшков Антон Ильич");
+            AddLine("Группа: ПКТб-26-1");
+            AddLine("Программа разработана в среде изучаемого языка C#");
+            y += 18;
+            AddLine("Тюменский индустриальный университет © 2023");
+            AddLine("Высшая школа цифровых технологий © 2023");
+            AddLine("Тюмень, ТИУ, Sprint6 Task7V16");
 
-            Label description = new Label
+            Button ok = new Button
             {
-                Dock = DockStyle.Fill,
-                Font = new Font("Segoe UI", 11F),
-                Text = "Программа открывает CSV-файл с матрицей целых чисел и показывает исходную " +
-                    "матрицу в таблице. Затем в пятой строке она заменяет все нечётные числа на −1, " +
-                    "показывает результат и сохраняет его в новый CSV-файл."
-            };
-
-            Button back = new Button
-            {
-                Text = "Назад",
+                Text = "ОК",
                 Size = new Size(110, 34),
                 Anchor = AnchorStyles.Bottom | AnchorStyles.Right,
-                DialogResult = DialogResult.Cancel
+                DialogResult = DialogResult.OK
             };
-            back.Location = new Point(ClientSize.Width - back.Width - 24, ClientSize.Height - back.Height - 20);
-            CancelButton = back;
+            ok.Location = new Point(ClientSize.Width - ok.Width - 24, ClientSize.Height - ok.Height - 20);
+            AcceptButton = ok;
+            CancelButton = ok;
 
-            textPanel.Controls.Add(description);
-            textPanel.Controls.Add(author);
-            textPanel.Controls.Add(title);
             Controls.Add(textPanel);
             Controls.Add(picture);
-            Controls.Add(back);
-            back.BringToFront();
+            Controls.Add(ok);
+            ok.BringToFront();
         }
     }
 }

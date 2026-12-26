@@ -19,7 +19,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task3.V26
 
             groupBoxTask.Location = new Point(12, 12);
             groupBoxTask.Size = new Size(630, 82);
-            groupBoxTask.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxTask.Text = "Условие";
             groupBoxTask.Controls.Add(labelCondition);
 
@@ -29,13 +28,11 @@ namespace Tyuiu.YushkovAI.Sprint6.Task3.V26
 
             groupBoxInput.Location = new Point(12, 100);
             groupBoxInput.Size = new Size(312, 190);
-            groupBoxInput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             groupBoxInput.Text = "Ввод данных";
             groupBoxInput.Controls.Add(dataGridViewInput);
 
             groupBoxOutput.Location = new Point(330, 100);
             groupBoxOutput.Size = new Size(312, 190);
-            groupBoxOutput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxOutput.Text = "Вывод данных";
             groupBoxOutput.Controls.Add(dataGridViewOutput);
 
@@ -47,7 +44,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task3.V26
 
             buttonHelp.Location = new Point(361, 302);
             buttonHelp.Size = new Size(128, 48);
-            buttonHelp.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonHelp.BackColor = SystemColors.ActiveCaption;
             buttonHelp.Text = "Справка";
             buttonHelp.UseVisualStyleBackColor = false;
@@ -55,7 +51,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task3.V26
 
             buttonCalculate.Location = new Point(495, 302);
             buttonCalculate.Size = new Size(147, 48);
-            buttonCalculate.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonCalculate.BackColor = Color.Lime;
             buttonCalculate.Text = "Выполнить";
             buttonCalculate.UseVisualStyleBackColor = false;
@@ -66,8 +61,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task3.V26
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(654, 362);
             Controls.AddRange(new Control[] { groupBoxTask, groupBoxInput, groupBoxOutput, buttonHelp, buttonCalculate });
-            FormBorderStyle = FormBorderStyle.Sizable;
-            MaximizeBox = true;
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Задание 3 | Вариант 26 | Юшков А. И.";
             ResumeLayout(false);
@@ -77,7 +72,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task3.V26
         {
             grid.Location = new Point(9, 23);
             grid.Size = new Size(294, 154);
-            grid.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             grid.AllowUserToAddRows = false;
             grid.AllowUserToDeleteRows = false;
             grid.AllowUserToResizeRows = false;

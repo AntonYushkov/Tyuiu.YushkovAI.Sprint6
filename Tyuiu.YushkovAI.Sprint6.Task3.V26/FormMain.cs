@@ -9,7 +9,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task3.V26
         public FormMain()
         {
             InitializeComponent();
-            MinimumSize = Size;
 
             int[,] initialMatrix =
             {

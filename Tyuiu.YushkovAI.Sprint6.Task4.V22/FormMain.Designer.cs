@@ -67,7 +67,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             groupBoxGraph.Controls.Add(panelChart);
             groupBoxGraph.Location = new Point(12, 122);
             groupBoxGraph.Size = new Size(484, 236);
-            groupBoxGraph.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
             groupBoxGraph.TabIndex = 1;
             groupBoxGraph.TabStop = false;
             groupBoxGraph.Text = "График функции";
@@ -78,7 +77,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             panelChart.BorderStyle = BorderStyle.FixedSingle;
             panelChart.Location = new Point(12, 23);
             panelChart.Size = new Size(460, 201);
-            panelChart.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             panelChart.Paint += panelChart_Paint;
 
             groupBoxInput.Name = "groupBoxInput";
@@ -88,7 +86,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             groupBoxInput.Controls.Add(textBoxStop);
             groupBoxInput.Location = new Point(12, 368);
             groupBoxInput.Size = new Size(484, 82);
-            groupBoxInput.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             groupBoxInput.TabIndex = 2;
             groupBoxInput.TabStop = false;
             groupBoxInput.Text = "Ввод данных";
@@ -121,7 +118,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             groupBoxOutput.Controls.Add(textBoxResult);
             groupBoxOutput.Location = new Point(508, 12);
             groupBoxOutput.Size = new Size(312, 438);
-            groupBoxOutput.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             groupBoxOutput.TabIndex = 3;
             groupBoxOutput.TabStop = false;
             groupBoxOutput.Text = "Вывод данных";
@@ -135,7 +131,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             textBoxResult.ReadOnly = true;
             textBoxResult.ScrollBars = ScrollBars.Both;
             textBoxResult.Size = new Size(288, 403);
-            textBoxResult.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             textBoxResult.TabIndex = 0;
             textBoxResult.WordWrap = false;
 
@@ -144,7 +139,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             buttonGetHelp.ForeColor = SystemColors.ActiveCaptionText;
             buttonGetHelp.Location = new Point(454, 461);
             buttonGetHelp.Size = new Size(114, 34);
-            buttonGetHelp.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonGetHelp.TabIndex = 4;
             buttonGetHelp.Text = "Справка";
             buttonGetHelp.UseVisualStyleBackColor = false;
@@ -156,7 +150,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             buttonSave.ForeColor = SystemColors.HighlightText;
             buttonSave.Location = new Point(578, 461);
             buttonSave.Size = new Size(114, 34);
-            buttonSave.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonSave.TabIndex = 5;
             buttonSave.Text = "Сохранить";
             buttonSave.UseVisualStyleBackColor = false;
@@ -167,7 +160,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             buttonCalculate.ForeColor = Color.Black;
             buttonCalculate.Location = new Point(702, 461);
             buttonCalculate.Size = new Size(118, 34);
-            buttonCalculate.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             buttonCalculate.TabIndex = 6;
             buttonCalculate.Text = "Выполнить";
             buttonCalculate.UseVisualStyleBackColor = false;
@@ -177,7 +169,6 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             labelStatus.AutoEllipsis = true;
             labelStatus.Location = new Point(12, 504);
             labelStatus.Size = new Size(808, 21);
-            labelStatus.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             labelStatus.TabIndex = 7;
 
             AcceptButton = buttonCalculate;
@@ -192,8 +183,8 @@ namespace Tyuiu.YushkovAI.Sprint6.Task4.V22
             Controls.Add(buttonSave);
             Controls.Add(buttonCalculate);
             Controls.Add(labelStatus);
-            FormBorderStyle = FormBorderStyle.Sizable;
-            MaximizeBox = true;
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Задание 4 | Вариант 22 | Юшков А. И.";
